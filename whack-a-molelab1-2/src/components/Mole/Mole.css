@@ -1,0 +1,16 @@
+.mole-hole {
+  width: 100px;
+  height: 100px;
+  background-color: #8B4513;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: crosshair;
+  border: 4px solid #65320d;
+}
+
+.mole-character {
+  font-size: 60px;
+  user-select: none;
+}
